@@ -889,7 +889,7 @@ function parseTraitFilters(value) {
 }
 
 function getSystemConfig() {
-  return CONFIG.SF2E ?? {};
+  return CONFIG.SF2E ?? CONFIG.PF2E ?? {};
 }
 
 function serializeTraitFilters(filters) {

@@ -39,4 +39,4 @@ Enter an encounter name if you want to target or reuse a specific Actor folder. 
 ## Compatibility
 
 - Foundry VTT `14.360`, maximum major version `14`.
-- SF2E system `1.0.3`, maximum major version `1`.
+- SF2E system `1.1.1` or newer.
